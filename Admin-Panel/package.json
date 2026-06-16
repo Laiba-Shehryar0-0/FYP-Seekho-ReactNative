@@ -1,0 +1,35 @@
+{
+  "name": "Admin-Panel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Seekho Admin Panel - React Native Mobile App",
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^1.22.3",
+    "@react-navigation/bottom-tabs": "^6.5.11",
+    "@react-navigation/native": "^6.1.17",
+    "@react-navigation/stack": "^6.3.20",
+    "react": "18.2.0",
+    "react-native": "0.72.7",
+    "react-native-gesture-handler": "^2.14.0",
+    "react-native-reanimated": "^3.8.1",
+    "react-native-safe-area-context": "^4.9.0",
+    "react-native-screens": "^3.29.0",
+    "react-native-vector-icons": "^10.0.3"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.3",
+    "@react-native-community/cli": "^11.3.10",
+    "@react-native/eslint-config": "^0.72.2",
+    "@react-native/metro-config": "^0.72.11",
+    "babel-jest": "^29.2.1",
+    "metro-react-native-babel-preset": "0.76.8"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
