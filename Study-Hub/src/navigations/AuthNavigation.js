@@ -74,7 +74,7 @@ const AuthNavigation = () => {
     checkFirstLaunch();
   }, []);
 
-  const initialRouteName = user ? 'Bottom' : (isAppFirstLaunched ? 'Signup' : 'SignIn');
+  const initialRouteName = user ? 'Bottom' : (isAppFirstLaunched ? 'OnboardingScreen' : 'SignIn');
 
   return (
     isAppFirstLaunched !== null && (
