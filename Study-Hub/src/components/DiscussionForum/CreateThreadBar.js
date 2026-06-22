@@ -125,7 +125,7 @@ const CreateThreadBar = ({value, onChangeText, onPressPost}) => {
         multiline
       />
      
-      <TouchableOpacity style={styles.postButtonGreen} onPress={handlePostThread}>
+      <TouchableOpacity style={styles.postButton} onPress={handlePostThread}>
         <Text style={styles.buttonText}>Post</Text>
       </TouchableOpacity>
       <TouchableOpacity
@@ -182,12 +182,6 @@ const styles = StyleSheet.create({
     minHeight: 30, // Adjust the height as needed
     textAlignVertical: 'top',
     
-  },
-  postButtonGreen: {
-    backgroundColor: COLORS.success,
-    padding: 10,
-    borderRadius: 10,
-    marginTop: 10,
   },
   postButton: {
     backgroundColor: COLORS.primary,
